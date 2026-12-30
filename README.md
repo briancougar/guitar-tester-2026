@@ -1,1 +1,0 @@
-# guitar-tester-2026
